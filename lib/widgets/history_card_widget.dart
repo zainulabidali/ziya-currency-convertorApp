@@ -19,8 +19,8 @@ class HistoryChart extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                'Exchange Rate History (7 days)',
-                style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
+                'Exchange Rate History',
+                style: TextStyle(fontSize: 12, fontWeight: FontWeight.bold),
               ),
               SizedBox(height: 10),
               Text(
@@ -65,7 +65,7 @@ class HistoryChart extends StatelessWidget {
               children: [
                 Text(
                   'Exchange Rate History',
-                  style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+                  style: TextStyle(fontSize: 15, fontWeight: FontWeight.bold),
                 ),
                 Chip(
                   label: Text(
